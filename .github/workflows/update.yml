@@ -1,0 +1,20 @@
+name: update
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: ./update.sh
+      - run: |
+          git diff --quiet && exit 0
+          version=$(sed -n 's|.*download/v\([^/]*\)/.*|\1|p' Formula/ghostsweep.rb | head -1)
+          git config user.name "Maksym Kokhanskyi"
+          git config user.email "16020353+m-kokhanskyi@users.noreply.github.com"
+          git commit -am "ghostsweep $version"
+          git push
