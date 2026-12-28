@@ -5,23 +5,23 @@ class Ghostsweep < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/m-kokhanskyi/ghostsweep/releases/download/v0.2.0/ghostsweep-aarch64-apple-darwin.tar.gz"
-      sha256 "33687768388c24802c068c409193b42cc106d590047397e1cdbb2c7d0c94d744"
+      url "https://github.com/m-kokhanskyi/ghostsweep/releases/download/v0.3.0/ghostsweep-aarch64-apple-darwin.tar.gz"
+      sha256 "576225656ed8e62db18c9507a70166afa26196dfd620cbbeb9de703bf957c200"
     end
     on_intel do
-      url "https://github.com/m-kokhanskyi/ghostsweep/releases/download/v0.2.0/ghostsweep-x86_64-apple-darwin.tar.gz"
-      sha256 "36188b69ea64b87ab923130954407dafdda7ffbeabff4786f87d3f13e0aff37f"
+      url "https://github.com/m-kokhanskyi/ghostsweep/releases/download/v0.3.0/ghostsweep-x86_64-apple-darwin.tar.gz"
+      sha256 "ba18abf2ccc7e78b00d370b632ce6692a626337f4b7adb775731ace45681fcf0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/m-kokhanskyi/ghostsweep/releases/download/v0.2.0/ghostsweep-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "fe24b51a9c3a7d82b3cfd16f3b5d32a8a45e62aa77d9541d25121e4dd6b9a9e3"
+      url "https://github.com/m-kokhanskyi/ghostsweep/releases/download/v0.3.0/ghostsweep-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "24c24cb79e37565b88bfc9dae1ea6be1fe7cde6cf7f21090518b22c0c26e28ab"
     end
     on_intel do
-      url "https://github.com/m-kokhanskyi/ghostsweep/releases/download/v0.2.0/ghostsweep-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b72f73094d8fd374f97c11d40f3cd79aefb2aa35ff8872e362efa11be7593673"
+      url "https://github.com/m-kokhanskyi/ghostsweep/releases/download/v0.3.0/ghostsweep-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "17505de4a3862886ebe8aff0ce75652c6fa3bc6cfab1f363909e503ac95d0eb2"
     end
   end
 
